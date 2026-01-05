@@ -1,0 +1,142 @@
+
+/* ================= GENERAL ================= */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f4f6f9;
+}
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* ================= SEARCH & PAGE SIZE ================= */
+div input[type="text"] {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+div select {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.4);
+}
+
+/* ================= FORM ================= */
+form {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+  font-weight: 600;
+  color: #34495e;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+}
+
+form button {
+  background: linear-gradient(to right, #3498db, #1abc9c);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: linear-gradient(to right, #1abc9c, #3498db);
+  transform: scale(1.05);
+}
+
+/* ================= TABLE ================= */
+table {
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+thead {
+  background: linear-gradient(to right, #2c3e50, #34495e);
+  color: white;
+}
+
+th,
+td {
+  text-align: center;
+  padding: 10px;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+  background-color: #ecf6ff;
+  transition: 0.3s;
+}
+
+/* ================= ACTION BUTTONS ================= */
+table button {
+  padding: 5px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-size: 13px;
+}
+
+table button:first-child {
+  background-color: #f39c12; /* Edit */
+}
+
+table button:first-child:hover {
+  background-color: #e67e22;
+}
+
+table button:last-child {
+  background-color: #e74c3c; /* Delete */
+}
+
+table button:last-child:hover {
+  background-color: #c0392b;
+}
+
+/* ================= PAGINATION ================= */
+div[style*="text-align:center"] button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin: 0 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+div[style*="text-align:center"] button:hover {
+  background-color: #2980b9;
+}
+
+div[style*="text-align:center"] span {
+  font-weight: bold;
+  color: #2c3e50;
+}

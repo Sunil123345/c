@@ -5,7 +5,6 @@
   "projects": {
     "customerReactiveForms": {
       "projectType": "application",
-      "schematics": {},
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
@@ -23,12 +22,7 @@
             ],
             "styles": [
               "src/styles.css"
-            ],
-            "server": "src/main.server.ts",
-            "outputMode": "server",
-            "ssr": {
-              "entry": "src/server.ts"
-            }
+            ]
           },
           "configurations": {
             "production": {
@@ -52,16 +46,16 @@
               "sourceMap": true
             }
           },
-          "defaultConfiguration": "production"
+          "defaultConfiguration": "development"
         },
         "serve": {
           "builder": "@angular/build:dev-server",
           "configurations": {
-            "production": {
-              "buildTarget": "customerReactiveForms:build:production"
-            },
             "development": {
               "buildTarget": "customerReactiveForms:build:development"
+            },
+            "production": {
+              "buildTarget": "customerReactiveForms:build:production"
             }
           },
           "defaultConfiguration": "development"
@@ -86,5 +80,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "4c8fdfbe-73ae-484a-a4fa-813016443d37"
   }
 }
